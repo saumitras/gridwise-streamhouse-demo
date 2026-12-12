@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.gridwise/
+.git/
+.venv/
+runtime/
+**/__pycache__/
+**/*.pyc
+frontend/node_modules/
+frontend/dist/
+.DS_Store

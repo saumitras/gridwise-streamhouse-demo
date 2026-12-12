@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data explorer · GridWise on Streamhouse</title>
+<link rel="stylesheet" href="/web/styles.css">
+</head>
+<body class="explorer">
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <a class="icon-btn" href="/" title="Back to the dashboard" id="backBtn"></a>
+      <div class="logo" id="logo">CF</div>
+      <div>
+        <div class="title">Data explorer</div>
+        <div class="sub" id="busLabel">Source records and parsed data</div>
+      </div>
+    </div>
+    <div class="hdr-stats" id="hdrStats"></div>
+    <div class="inject"><input type="text" id="search" placeholder="Filter rows…" class="search"></div>
+  </header>
+
+  <div class="xp">
+    <nav class="xp-side" id="side"></nav>
+    <section class="panel xp-main" data-panel="xmain">
+      <div class="phead"><div><h2 id="xTitle">Topics</h2><p id="xSub">Pick a topic or a reference table</p></div>
+        <div class="phead-tools"><div class="tabs" id="tabs"></div><button class="btn sm" id="refresh">Refresh</button><div class="pctl"></div></div>
+      </div>
+      <div class="pbody" id="xBody"><div class="empty">Pick a topic on the left.</div></div>
+    </section>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="icon-btn lb-close" id="lbClose" title="Close (Esc)"></button>
+  <div class="lb-frame"><div class="photo" id="lbPhoto"></div><div class="lb-cap" id="lbCap"></div></div>
+</div>
+<script src="/web/explorer.js"></script>
+</body>
+</html>

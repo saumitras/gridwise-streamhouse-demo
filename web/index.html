@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GridWise on Streamhouse</title>
+<link rel="stylesheet" href="/web/styles.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" id="logo">CF</div>
+      <div>
+        <div class="title"><span id="appName">GridWise</span> <span class="on">·</span> Confluent Streamhouse Demo</div>
+        <div class="sub">Streaming agents for EV fast chargers</div>
+      </div>
+    </div>
+    <div class="hdr-stats" id="hdrStats"></div>
+    <div class="inject">
+      <select id="scenario" class="select"></select>
+      <button id="injectBtn" class="btn primary">Inject fault</button>
+    </div>
+    <button class="icon-btn hdr-icon" id="lakeBtn" title="Lakehouse: Tableflow history, calibration and KPIs (Flink snapshot queries over Iceberg)">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1.5 11.5c1.4 0 1.4-1 2.8-1s1.4 1 2.8 1 1.4-1 2.8-1 1.4 1 2.8 1 1.4-1 1.8-1"/><path d="M1.5 14c1.4 0 1.4-1 2.8-1s1.4 1 2.8 1 1.4-1 2.8-1 1.4 1 2.8 1 1.4-1 1.8-1"/><path d="M4 8.5V4l4-2.5L12 4v4.5"/></svg>
+    </button>
+    <a class="icon-btn hdr-icon" href="/explorer" target="_blank" rel="noopener" title="Data explorer: source records and parsed data (opens a new tab)">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="8" cy="3.6" rx="5.2" ry="2"/><path d="M2.8 3.6v8.8c0 1.1 2.3 2 5.2 2s5.2-.9 5.2-2V3.6"/><path d="M2.8 8c0 1.1 2.3 2 5.2 2s5.2-.9 5.2-2"/></svg>
+    </a>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <main class="grid">
+    <section class="panel p-fleet" data-panel="fleet">
+      <div class="phead"><div><h2>Chargers</h2><p id="fleetSub">Live state per charger</p></div><div class="pctl"></div></div>
+      <div class="pbody"><div id="fleet"></div></div>
+    </section>
+
+    <div class="col-center">
+    <section class="panel p-mesh" data-panel="mesh">
+      <div class="phead"><div><h2>Agent mesh</h2><p>Agents talk only through Kafka topics</p></div><div class="pctl"></div></div>
+      <div class="pbody"><svg id="mesh" viewBox="0 0 940 380" preserveAspectRatio="xMidYMid meet"></svg></div>
+    </section>
+
+    <section class="panel p-stream" data-panel="stream">
+      <div class="phead"><div><h2>Live topics</h2><p>Click a message to read it</p></div>
+        <div class="phead-tools">
+          <label class="toggle"><input type="checkbox" id="showTelemetry"><span></span>Telemetry</label>
+          <label class="toggle"><input type="checkbox" id="showTraces" checked><span></span>Agent steps</label>
+          <button class="btn ghost sm" id="pauseBtn" title="Pause the list (messages keep arriving)">Pause</button>
+          <div class="pctl"></div>
+        </div>
+      </div>
+      <div class="pbody"><div id="stream"></div></div>
+    </section>
+    </div>
+
+    <section class="panel p-cases" data-panel="cases">
+      <div class="phead"><div><h2>Cases</h2><p>Open, preventive, resolved</p></div><div class="pctl"></div></div>
+      <div class="pbody">
+        <div id="caseList"></div>
+        <h3 class="sect">Lessons</h3>
+        <div id="lessons"></div>
+      </div>
+    </section>
+
+    <section class="panel p-detail" data-panel="detail">
+      <div class="phead"><div><h2 id="detailTitle">Case</h2><p id="detailSub">Inject a fault, then pick a case to follow the agents</p></div><div class="pctl"></div></div>
+      <div class="pbody" id="detail"><div class="empty">No case selected yet.</div></div>
+    </section>
+  </main>
+</div>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="phead">
+    <div><h2 id="msgTitle">Message</h2><p id="msgSub"></p></div>
+    <div class="pctl">
+      <button class="icon-btn" id="msgMax" title="Full screen"></button>
+      <button class="icon-btn" id="msgClose" title="Close (Esc)"></button>
+    </div>
+  </div>
+  <div class="pbody" id="msgBody"></div>
+</aside>
+
+<aside class="drawer wide" id="lake" aria-hidden="true">
+  <div class="phead">
+    <div><h2>Lakehouse · Tableflow</h2><p>Flink snapshot queries over the Iceberg tables Tableflow keeps for each topic</p></div>
+    <div class="pctl"><button class="btn sm" id="lakeRun">Run queries</button><button class="icon-btn" id="lakeClose" title="Close (Esc)"></button></div>
+  </div>
+  <div class="pbody" id="lakeBody"></div>
+</aside>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="icon-btn lb-close" id="lbClose" title="Close (Esc)"></button>
+  <div class="lb-frame"><div class="photo" id="lbPhoto"></div><div class="lb-cap" id="lbCap"></div></div>
+</div>
+
+<div id="toast"></div>
+<script src="/web/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,444 @@
+{
+ "CONN_TEMP_DERATE": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=HighTemperature vendorErrorCode=CONN_TEMP_DERATE info=\"T1=91.3C T2=89.1C I=199A\"",
+   "severity": "Warning",
+   "subsystem": "Connector"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=HighTemperature vendorErrorCode=CONN_TEMP_DERATE info=\"T1=82.3C T2=89.1C I=240A\"",
+   "severity": "Warning",
+   "subsystem": "Connector"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=HighTemperature vendorErrorCode=CONN_TEMP_DERATE info=\"T1=83.4C T2=83.9C I=206A\"",
+   "severity": "Warning",
+   "subsystem": "Connector"
+  }
+ ],
+ "CONN_OVERTEMP_STOP": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=HighTemperature vendorErrorCode=CONN_OVERTEMP_STOP info=\"T1=82.1C T2=91.3C I=255A\"",
+   "severity": "Error",
+   "subsystem": "Connector"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=HighTemperature vendorErrorCode=CONN_OVERTEMP_STOP info=\"T1=82.5C T2=81.2C I=211A\"",
+   "severity": "Error",
+   "subsystem": "Connector"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=HighTemperature vendorErrorCode=CONN_OVERTEMP_STOP info=\"T1=96.4C T2=84.8C I=211A\"",
+   "severity": "Error",
+   "subsystem": "Connector"
+  }
+ ],
+ "CONN_TEMP_SENSOR_DEV": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=CONN_TEMP_SENSOR_DEV info=\"T1=85.0C T2=81.8C I=166A\"",
+   "severity": "Warning",
+   "subsystem": "Connector"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=CONN_TEMP_SENSOR_DEV info=\"T1=83.7C T2=91.6C I=258A\"",
+   "severity": "Warning",
+   "subsystem": "Connector"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=CONN_TEMP_SENSOR_DEV info=\"T1=93.1C T2=93.4C I=231A\"",
+   "severity": "Warning",
+   "subsystem": "Connector"
+  }
+ ],
+ "PM_FAULT": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=InternalError vendorErrorCode=PM_FAULT info=\"module=2 Vout=430V\"",
+   "severity": "Error",
+   "subsystem": "Power module"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=InternalError vendorErrorCode=PM_FAULT info=\"module=1 Vout=552V\"",
+   "severity": "Error",
+   "subsystem": "Power module"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=InternalError vendorErrorCode=PM_FAULT info=\"module=2 Vout=693V\"",
+   "severity": "Error",
+   "subsystem": "Power module"
+  }
+ ],
+ "PM_OUTPUT_LOW": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=PM_OUTPUT_LOW info=\"module=1 Vout=518V\"",
+   "severity": "Warning",
+   "subsystem": "Power module"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=PM_OUTPUT_LOW info=\"module=3 Vout=599V\"",
+   "severity": "Warning",
+   "subsystem": "Power module"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=PM_OUTPUT_LOW info=\"module=1 Vout=644V\"",
+   "severity": "Warning",
+   "subsystem": "Power module"
+  }
+ ],
+ "DC_OVERVOLT": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=OverVoltage vendorErrorCode=DC_OVERVOLT info=\"module=1 Vout=526V\"",
+   "severity": "Error",
+   "subsystem": "Power module"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=OverVoltage vendorErrorCode=DC_OVERVOLT info=\"module=1 Vout=573V\"",
+   "severity": "Error",
+   "subsystem": "Power module"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=OverVoltage vendorErrorCode=DC_OVERVOLT info=\"module=2 Vout=533V\"",
+   "severity": "Error",
+   "subsystem": "Power module"
+  }
+ ],
+ "FAN_RPM_LOW": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=FAN_RPM_LOW info=\"cabinet=61.0C fan=1349rpm\"",
+   "severity": "Warning",
+   "subsystem": "Cooling"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=FAN_RPM_LOW info=\"cabinet=66.1C fan=1039rpm\"",
+   "severity": "Warning",
+   "subsystem": "Cooling"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=FAN_RPM_LOW info=\"cabinet=67.5C fan=1370rpm\"",
+   "severity": "Warning",
+   "subsystem": "Cooling"
+  }
+ ],
+ "CABINET_OVERTEMP": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=HighTemperature vendorErrorCode=CABINET_OVERTEMP info=\"cabinet=59.9C fan=1368rpm\"",
+   "severity": "Error",
+   "subsystem": "Cooling"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=HighTemperature vendorErrorCode=CABINET_OVERTEMP info=\"cabinet=59.2C fan=1793rpm\"",
+   "severity": "Error",
+   "subsystem": "Cooling"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=HighTemperature vendorErrorCode=CABINET_OVERTEMP info=\"cabinet=66.5C fan=1005rpm\"",
+   "severity": "Error",
+   "subsystem": "Cooling"
+  }
+ ],
+ "COOLANT_FLOW_LOW": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=COOLANT_FLOW_LOW info=\"seq=8352\"",
+   "severity": "Warning",
+   "subsystem": "Cooling"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=COOLANT_FLOW_LOW info=\"seq=6922\"",
+   "severity": "Warning",
+   "subsystem": "Cooling"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=COOLANT_FLOW_LOW info=\"seq=9285\"",
+   "severity": "Warning",
+   "subsystem": "Cooling"
+  }
+ ],
+ "CONTACTOR_WELD": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=PowerSwitchFailure vendorErrorCode=CONTACTOR_WELD info=\"seq=9609\"",
+   "severity": "Error",
+   "subsystem": "DC switching"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=PowerSwitchFailure vendorErrorCode=CONTACTOR_WELD info=\"seq=2685\"",
+   "severity": "Error",
+   "subsystem": "DC switching"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=PowerSwitchFailure vendorErrorCode=CONTACTOR_WELD info=\"seq=1563\"",
+   "severity": "Error",
+   "subsystem": "DC switching"
+  }
+ ],
+ "CONTACTOR_FB_MISMATCH": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=PowerSwitchFailure vendorErrorCode=CONTACTOR_FB_MISMATCH info=\"seq=2010\"",
+   "severity": "Warning",
+   "subsystem": "DC switching"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=PowerSwitchFailure vendorErrorCode=CONTACTOR_FB_MISMATCH info=\"seq=6747\"",
+   "severity": "Warning",
+   "subsystem": "DC switching"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=PowerSwitchFailure vendorErrorCode=CONTACTOR_FB_MISMATCH info=\"seq=5942\"",
+   "severity": "Warning",
+   "subsystem": "DC switching"
+  }
+ ],
+ "IMD_FAULT": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=GroundFailure vendorErrorCode=IMD_FAULT info=\"seq=8684\"",
+   "severity": "Error",
+   "subsystem": "Insulation"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=GroundFailure vendorErrorCode=IMD_FAULT info=\"seq=7309\"",
+   "severity": "Error",
+   "subsystem": "Insulation"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=GroundFailure vendorErrorCode=IMD_FAULT info=\"seq=9803\"",
+   "severity": "Error",
+   "subsystem": "Insulation"
+  }
+ ],
+ "GROUND_FAULT": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=GroundFailure vendorErrorCode=GROUND_FAULT info=\"seq=6291\"",
+   "severity": "Error",
+   "subsystem": "Insulation"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=GroundFailure vendorErrorCode=GROUND_FAULT info=\"seq=6045\"",
+   "severity": "Error",
+   "subsystem": "Insulation"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=GroundFailure vendorErrorCode=GROUND_FAULT info=\"seq=5167\"",
+   "severity": "Error",
+   "subsystem": "Insulation"
+  }
+ ],
+ "EVCOMM_SLAC_FAIL": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=EVCommunicationError vendorErrorCode=EVCOMM_SLAC_FAIL info=\"seq=3702\"",
+   "severity": "Warning",
+   "subsystem": "Vehicle comms"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=EVCommunicationError vendorErrorCode=EVCOMM_SLAC_FAIL info=\"seq=2192\"",
+   "severity": "Warning",
+   "subsystem": "Vehicle comms"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=EVCommunicationError vendorErrorCode=EVCOMM_SLAC_FAIL info=\"seq=5483\"",
+   "severity": "Warning",
+   "subsystem": "Vehicle comms"
+  }
+ ],
+ "EVCOMM_TIMEOUT": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=EVCommunicationError vendorErrorCode=EVCOMM_TIMEOUT info=\"seq=2216\"",
+   "severity": "Error",
+   "subsystem": "Vehicle comms"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=EVCommunicationError vendorErrorCode=EVCOMM_TIMEOUT info=\"seq=2255\"",
+   "severity": "Error",
+   "subsystem": "Vehicle comms"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=EVCommunicationError vendorErrorCode=EVCOMM_TIMEOUT info=\"seq=5436\"",
+   "severity": "Error",
+   "subsystem": "Vehicle comms"
+  }
+ ],
+ "LOCK_FAIL": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=ConnectorLockFailure vendorErrorCode=LOCK_FAIL info=\"seq=1300\"",
+   "severity": "Error",
+   "subsystem": "Connector"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=ConnectorLockFailure vendorErrorCode=LOCK_FAIL info=\"seq=2199\"",
+   "severity": "Error",
+   "subsystem": "Connector"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=ConnectorLockFailure vendorErrorCode=LOCK_FAIL info=\"seq=6805\"",
+   "severity": "Error",
+   "subsystem": "Connector"
+  }
+ ],
+ "LOCK_FB_ERR": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=ConnectorLockFailure vendorErrorCode=LOCK_FB_ERR info=\"seq=9942\"",
+   "severity": "Warning",
+   "subsystem": "Connector"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=ConnectorLockFailure vendorErrorCode=LOCK_FB_ERR info=\"seq=4939\"",
+   "severity": "Warning",
+   "subsystem": "Connector"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=ConnectorLockFailure vendorErrorCode=LOCK_FB_ERR info=\"seq=5888\"",
+   "severity": "Warning",
+   "subsystem": "Connector"
+  }
+ ],
+ "AC_UNDERVOLT": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=UnderVoltage vendorErrorCode=AC_UNDERVOLT info=\"seq=5262\"",
+   "severity": "Warning",
+   "subsystem": "AC input"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=UnderVoltage vendorErrorCode=AC_UNDERVOLT info=\"seq=3620\"",
+   "severity": "Warning",
+   "subsystem": "AC input"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=UnderVoltage vendorErrorCode=AC_UNDERVOLT info=\"seq=3128\"",
+   "severity": "Warning",
+   "subsystem": "AC input"
+  }
+ ],
+ "AC_PHASE_LOSS": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=UnderVoltage vendorErrorCode=AC_PHASE_LOSS info=\"seq=3418\"",
+   "severity": "Error",
+   "subsystem": "AC input"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=UnderVoltage vendorErrorCode=AC_PHASE_LOSS info=\"seq=7689\"",
+   "severity": "Error",
+   "subsystem": "AC input"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=UnderVoltage vendorErrorCode=AC_PHASE_LOSS info=\"seq=4223\"",
+   "severity": "Error",
+   "subsystem": "AC input"
+  }
+ ],
+ "RFID_READER_FAIL": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=ReaderFailure vendorErrorCode=RFID_READER_FAIL info=\"seq=6834\"",
+   "severity": "Error",
+   "subsystem": "Payment"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=ReaderFailure vendorErrorCode=RFID_READER_FAIL info=\"seq=3937\"",
+   "severity": "Error",
+   "subsystem": "Payment"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=ReaderFailure vendorErrorCode=RFID_READER_FAIL info=\"seq=6611\"",
+   "severity": "Error",
+   "subsystem": "Payment"
+  }
+ ],
+ "PAYMENT_TIMEOUT": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=PAYMENT_TIMEOUT info=\"seq=5144\"",
+   "severity": "Warning",
+   "subsystem": "Payment"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=PAYMENT_TIMEOUT info=\"seq=1728\"",
+   "severity": "Warning",
+   "subsystem": "Payment"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=OtherError vendorErrorCode=PAYMENT_TIMEOUT info=\"seq=5166\"",
+   "severity": "Warning",
+   "subsystem": "Payment"
+  }
+ ],
+ "CTRL_WATCHDOG_RESET": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=ResetFailure vendorErrorCode=CTRL_WATCHDOG_RESET info=\"seq=4135\"",
+   "severity": "Error",
+   "subsystem": "Controller"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=ResetFailure vendorErrorCode=CTRL_WATCHDOG_RESET info=\"seq=3914\"",
+   "severity": "Error",
+   "subsystem": "Controller"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Faulted errorCode=ResetFailure vendorErrorCode=CTRL_WATCHDOG_RESET info=\"seq=6308\"",
+   "severity": "Error",
+   "subsystem": "Controller"
+  }
+ ],
+ "OCPP_WS_DISCONNECT": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=WeakSignal vendorErrorCode=OCPP_WS_DISCONNECT info=\"seq=6410\"",
+   "severity": "Warning",
+   "subsystem": "Backend"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=WeakSignal vendorErrorCode=OCPP_WS_DISCONNECT info=\"seq=3005\"",
+   "severity": "Warning",
+   "subsystem": "Backend"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=SuspendedEVSE errorCode=WeakSignal vendorErrorCode=OCPP_WS_DISCONNECT info=\"seq=1750\"",
+   "severity": "Warning",
+   "subsystem": "Backend"
+  }
+ ],
+ "SESSION_START": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Charging errorCode=NoError vendorErrorCode=SESSION_START info=\"txn=297395 idTag=****6762\"",
+   "severity": "Info",
+   "subsystem": "Session"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Charging errorCode=NoError vendorErrorCode=SESSION_START info=\"txn=189164 idTag=****3530\"",
+   "severity": "Info",
+   "subsystem": "Session"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Charging errorCode=NoError vendorErrorCode=SESSION_START info=\"txn=223776 idTag=****2592\"",
+   "severity": "Info",
+   "subsystem": "Session"
+  }
+ ],
+ "SESSION_END": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Finishing errorCode=NoError vendorErrorCode=SESSION_END info=\"txn=350432 idTag=****7679\"",
+   "severity": "Info",
+   "subsystem": "Session"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Finishing errorCode=NoError vendorErrorCode=SESSION_END info=\"txn=323909 idTag=****9852\"",
+   "severity": "Info",
+   "subsystem": "Session"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Finishing errorCode=NoError vendorErrorCode=SESSION_END info=\"txn=617004 idTag=****5784\"",
+   "severity": "Info",
+   "subsystem": "Session"
+  }
+ ],
+ "AUTH_ACCEPTED": [
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Charging errorCode=NoError vendorErrorCode=AUTH_ACCEPTED info=\"txn=388370 idTag=****3350\"",
+   "severity": "Info",
+   "subsystem": "Session"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Charging errorCode=NoError vendorErrorCode=AUTH_ACCEPTED info=\"txn=486570 idTag=****9095\"",
+   "severity": "Info",
+   "subsystem": "Session"
+  },
+  {
+   "evt_text": "StatusNotification connectorId=1 status=Charging errorCode=NoError vendorErrorCode=AUTH_ACCEPTED info=\"txn=340839 idTag=****4206\"",
+   "severity": "Info",
+   "subsystem": "Session"
+  }
+ ]
+}
